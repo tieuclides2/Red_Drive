@@ -1,0 +1,30 @@
+nav {
+  background: linear-gradient(90deg, #111 60%, #222 100%);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0 1.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav a.active {
+  background: #e53935;
+  color: #fff;
+}
+
+nav a:hover {
+  background: #e53935cc;
+  color: #fff;
+}
